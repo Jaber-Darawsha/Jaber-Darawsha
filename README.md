@@ -25,6 +25,7 @@ I'm passionate about understanding how hardware works at the design level and ex
 - Universal Verification Methodology (UVM)
 - Functional Verification
 - Functional Coverage
+  
 - ِسسثقف
 **Hardware Security**
 - Hardware Security Research
