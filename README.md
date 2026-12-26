@@ -1,61 +1,38 @@
-# Hi, I'm Jaber Darawsha 👋
+# Jaber Darawsha
 
-I'm a Computer Engineer focused on **RTL Design**, **Hardware Security** and **Design Verification**.
+**Designing, verifying, and securing digital hardware.**
 
-My technical interests include digital design, processor architecture, hardware description languages, and secure hardware systems.
+Computer Engineer focused on RTL Design, FPGA Development, Design Verification, and Hardware Security. I work with SystemVerilog, UVM, VHDL, and digital hardware architectures, with a strong interest in processor architecture and secure hardware systems.
 
-I'm passionate about understanding how hardware works at the design level and exploring security challenges that affect modern digital systems.
+My approach goes beyond making hardware work — I am interested in understanding how it works, verifying its correctness, and exploring how to make it more secure.
 
+##  Technical Focus
 
-##  Technical Skills
+- **RTL & Digital Design:** SystemVerilog, Verilog, VHDL, FSMs, Computer Architecture, Communication Protocols.
+- **FPGA Development:** FPGA-based Digital Systems, RTL Implementation.
+- **Design Verification:** SystemVerilog Assertions (SVA), UVM, Functional Verification, Functional Coverage.
+- **Hardware Security:** Side-Channel Attacks, Secure Hardware Design, Hardware Security Research.
 
-**Hardware Description Languages**
-- SystemVerilog
-- Verilog
-- VHDL
+##  Selected Work
 
-**RTL Design & Digital Design**
-- Combinational & Sequential Logic
-- Finite State Machines (FSM)
-- Computer Architecture
-- RTL Modeling
-
-**Verification**
-- SystemVerilog Assertions (SVA)
-- Universal Verification Methodology (UVM)
-- Functional Verification
-- Functional Coverage
-
-**Hardware Security**
-- Hardware Security Research
-- Secure Hardware Design Concepts
-
-##  Projects & Research
-
-I'm currently organizing and documenting my hardware design and verification projects.
-
-My project portfolio will focus on:
-
-- **RTL Design:** Digital circuits, FSMs, registers, and memory architectures.
-- **Design Verification:** SystemVerilog testbenches, assertions, and functional verification.
-- **Hardware Security:** Research and technical exploration of hardware security vulnerabilities and countermeasures.
+| Project | Description |
+|---------|-------------|
+| **ALU Unit Verification** | UVM-based verification of a 32-bit ALU using SystemVerilog. |
+| **FIFO Verification** | Functional verification of FIFO operations and boundary conditions. |
+| **3-Requestor Arbiter** | VHDL-based arbiter design and testbench verification. |
+| **Hardware Security Review** | Independent technical review of timing side-channel attacks and the SafeTI countermeasure. |
 
 ##  Research
 
-### A Technical Review of On-chip Traffic Injection to Counteract Timing Side-Channel Attacks
+** A Technical Review of On-chip Traffic Injection to Counteract Timing Side-Channel Attacks**
 
-**Independent Technical Review**
+An independent technical review exploring timing-based information leakage, the SafeTI approach, and on-chip traffic injection as a countermeasure.
 
-An independent technical review exploring timing side-channel attacks, the SafeTI approach, and the use of on-chip traffic injection as a countermeasure to reduce information leakage.
+- **Focus:** Hardware Security & Side-Channel Attacks
+- **Published on:** Zenodo
+- **DOI:** [10.5281/zenodo.24600448](https://doi.org/10.5281/zenodo.24600448)
 
-- **Topics:** Hardware Security, Side-Channel Attacks, SafeTI.
-- **Publication:** Zenodo.
-- **DOI:** [10.5281/zenodo.24600448]([https://doi.org/10.5281/zenodo.24600448](https://doi.org/10.5281/zenodo.24600448))
+##  Connect
 
-## Connect with Me
-
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/jaber-darawsheh-437473271/)
-- **Email:** jaberdarawsheh@gmail.com
-- **GitHub:** [My GitHub Profile](https://github.com/Jaber-Darawsha)
-
-I'm always open to connecting with engineers, researchers, and professionals interested in RTL Design, Digital Hardware, and Hardware Security.
+- **Website:** [darawshajaber.netlify.app](https://darawshajaber.netlify.app/)
+- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/jaber-darawsheh-437473271/)
